@@ -121,15 +121,6 @@ Companion app para Dungeons & Dragons con gestión avanzada de personajes:
 
 ---
 
-## 🎮 Intereses adicionales
-
-Entusiasta de **Magic: The Gathering** con experiencia en:
-- Análisis competitivo de metagame
-- Evaluación de cartas y deckbuilding
-- Creator del proyecto **MazoArcano** (recomendador de mazos con IA en español)
-
----
-
 ## 📞 Conecta conmigo
 
 - **Email:** ji.leblanc.aravena@gmail.com
@@ -142,7 +133,7 @@ Entusiasta de **Magic: The Gathering** con experiencia en:
 ## 💬 Disponibilidad
 
 **Buscando:** Posición de Desarrollador Full-Stack (Junior/Semi-Senior)  
-**Ubicación:** Santiago, Chile (disponible híbrido/remoto)  
+**Ubicación:** Santiago, Chile | Arica, Chile (disponible híbrido/remoto)  
 **Disponibilidad:** Inmediata
 
 ---
