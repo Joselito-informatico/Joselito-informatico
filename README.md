@@ -57,7 +57,7 @@ Aplicación para gestionar personajes de Dungeons & Dragons, con inventario y la
 | Área | Conocimientos |
 |---|---|
 | **Análisis funcional** | Levantamiento de requerimientos, análisis de procesos, documentación técnica, manuales de usuario, capacitación y soporte a usuarios |
-| **Desarrollo** | React, TypeScript, JavaScript, Node.js, Express, API REST, PHP, C, C++, HTML5, CSS3, Tailwind CSS; C# y Python (nivel básico) |
+| **Desarrollo** | React, TypeScript, JavaScript, Node.js, Express, API REST, PHP, Python, C, C++, C# (nivel básico), HTML5, CSS3, Tailwind CSS |
 | **Datos** | Power BI (modelado, DAX, RLS), Excel, MySQL, MongoDB, análisis exploratorio de datos |
 | **Herramientas** | Git, GitHub, Linux, Microsoft 365 |
 | **Redes y seguridad** | Fundamentos de redes, análisis de ciberseguridad (nivel junior) |
