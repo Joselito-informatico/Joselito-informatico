@@ -1,148 +1,73 @@
 # Hola 👋 Soy José Ignacio Le Blanc
 
-Desarrollador Full-Stack especializado en **React + Node.js + MongoDB (MERN Stack)**  
-Ingeniero Civil en Computación | Universidad de Tarapacá (Graduado 2025)
+**Ingeniero Civil en Computación e Informática | Análisis funcional y desarrollo de software**
+
+📍 Arica, Chile · Disponible para trabajo 100% remoto o traslado inmediato
+
+[Portafolio](https://jleblanc.vercel.app) · [LinkedIn](https://www.linkedin.com/in/j-leblanc-ing/) · [ji.leblanc.aravena@gmail.com](mailto:ji.leblanc.aravena@gmail.com) · +56 9 3873 7240
 
 ---
 
 ## 🎯 Sobre mí
 
-Soy un desarrollador recientemente graduado con **5 meses de experiencia práctica intensiva** en:
-- **Frontend:** React, TypeScript, Tailwind CSS, Vite
-- **Backend:** Node.js, Express, NestJS (aprendiendo)
-- **Bases de datos:** MongoDB, MySQL, PostgreSQL
-- **DevOps:** Docker, Git, CI/CD basics, Linux
-- **Análisis:** Power BI (Certificado Master)
+Tengo más de un año de experiencia levantando requerimientos con usuarios y clientes, analizando procesos operativos y convirtiéndolos en soluciones de software. También elaboro documentación técnica y manuales de usuario, analizo datos con Power BI y hago clases en la universidad.
 
-**Ganador:** 🏆 3er Lugar - Rally Latinoamericano de Innovación 2025
-
-**Certificaciones actuales:**
-- 🎖️ Power BI Master (Dic 2025)
-- 🎖️ CCNA: Introduction to Networks (2024)
-- 🎖️ Junior Cybersecurity Analyst (2024)
-
----
-
-## 🚀 Proyectos destacados
-
-### 1. **SistemaTickets** - Plataforma de Gestión de Incidencias
-**Stack:** React | Node.js + Express | MongoDB | TypeScript
-
-Una plataforma integral para gestión de tickets con análisis en tiempo real (práctica en TI-Impulso):
-- ✅ Diseño de esquemas NoSQL complejos con índices optimizados
-- ✅ APIs REST escalables con optimización de queries (6.7x más rápido)
-- ✅ Dashboard con métricas de FCR (First Contact Resolution)
-- ✅ Chatbot inteligente integrado
-- ✅ Arquitectura lista para microservicios
-
-**Impacto:** Aumentó tasa FCR, redujo MTTR en 40%
-
-📊 [Ver código completo](https://github.com/Joselito-informatico/SistemaTickets)
-
----
-
-### 2. **ResumeAI Studio** - Generador de CVs optimizados para ATS
-**Stack:** React 18 | Vite | Tailwind CSS | JSON Schema
-
-Plataforma web para crear currículums optimizados automáticamente para sistemas ATS:
-- ✅ Editor en tiempo real basado en JSON Schema
-- ✅ Renderizado dinámico de componentes React
-- ✅ Validación automática de campos
-- ✅ Diseño responsive y profesional
-- ✅ Deploy listo para producción
-
-📊 [Ver código completo](https://github.com/Joselito-informatico/resumai-studio)
-
----
-
-### 3. **Quest-Vault** - Aplicación D&D Multiplataforma
-**Stack:** React | Capacitor | State Management | Logic Engine
-
-Companion app para Dungeons & Dragons con gestión avanzada de personajes:
-- ✅ Creador de personajes con UI guiada
-- ✅ Gestor de estadísticas en tiempo real
-- ✅ Motor lanzamiento de dados integrado
-- ✅ Soporte multiplataforma (iOS, Android, Web vía Capacitor)
-- ✅ State management eficiente con Context API
-
-📊 [Ver código completo](https://github.com/Joselito-informatico/DnD-app)
+🏆 **Tercer lugar, categoría Impacto Social** – Rally Latinoamericano de Innovación 2025
 
 ---
 
 ## 💼 Experiencia
 
-### **Desarrollador Full-Stack** | TI-Impulso (Feb 2025 - Abr 2025)
-- Desarrollo de plataforma MERN para gestión integral de tickets
-- Diseño e implementación de esquemas NoSQL (Mongoose)
-- Optimización de queries complejas (reducción 800ms → 120ms)
-- Integración de APIs REST y gestión de errores
-- Trabajo en equipo ágil (SCRUM)
-- Participación en decisiones arquitectónicas
+**Cofundador | KunDev** · 09/2026 – Actualidad
+- Levanto necesidades con dueños de pymes de Arica y analizo sus procesos operativos.
+- Diseño y desarrollo soluciones a medida, como sistemas de agendamiento y plataformas de gestión interna.
 
-### **Desarrollador Freelancer** | Full-Stack Web (Sept 2024 - Oct 2024)
-- Desarrollo de sistema HelpDesk con PHP y MySQL
-- Automatización de flujos operativos de atención técnica
-- Documentación técnica y manuales de usuario
-- Entrega de código limpio y documentado
+**Profesor universitario | Universidad de Tarapacá** · 06/2026 – Actualidad
+- Docente de Introducción al Cálculo, Álgebra I y Bioestadística.
 
----
+**Ingeniero de Software (independiente) | Universidad de Tarapacá** · 03/2025 – 09/2025
+- Desarrollé un sistema para gestionar los informes científicos del Centro Ético Científico, desde el levantamiento de requerimientos.
 
-## 🛠️ Tech Stack Completo
+**Desarrollador de Sistema de Tickets (práctica profesional) | TI-Impulso** · 02/2025 – 04/2025
+- Desarrollé una plataforma MERN de gestión de incidencias con chatbot y panel de métricas.
 
-| Categoría | Tecnologías |
-|-----------|------------|
-| **Frontend** | React 18, TypeScript, Vite, Tailwind CSS, Next.js, Capacitor |
-| **Backend** | Node.js, Express, NestJS (learning), PHP (basics) |
-| **Databases** | MongoDB, MySQL, PostgreSQL, Mongoose |
-| **DevOps** | Docker, Git/GitHub, Linux, VS Code |
-| **Analytics** | Power BI (DAX), Excel avanzado |
-| **Security** | JWT, bcrypt, HTTPS, CORS |
-| **Testing** | Jest, React Testing Library (basics) |
-| **Metodologías** | Agile/SCRUM, TDD, REST APIs |
+**Desarrollador Full-Stack | Freelance** · 09/2024 – 10/2024
+- Desarrollé un sistema Help Desk a medida con PHP y MySQL, con documentación técnica y manuales de usuario.
 
 ---
 
-## 📚 Actualmente aprendiendo
+## 🚀 Proyectos destacados
 
-- 🔷 **NestJS** (arquitectura empresarial con TypeScript)
-- 🔷 **Microservicios** (Event-Driven Architecture)
-- 🔷 **GCP** (Google Cloud Platform)
-- 🔷 **Advanced DevOps** (CI/CD pipelines, Kubernetes basics)
+### [SistemaTickets](https://github.com/Joselito-informatico/SistemaTickets)
+Plataforma de gestión de incidencias con tres roles, panel de métricas y un chatbot que sugiere soluciones predefinidas según la categoría del ticket.
+`React` `Node.js` `Express` `MongoDB`
 
----
+### [ResumAI Studio](https://github.com/Joselito-informatico/resumai-studio) · [Ver demo](https://resumai-studio.vercel.app)
+Plataforma web para crear currículums optimizados para sistemas ATS, con editor en tiempo real basado en esquemas JSON.
+`React` `TypeScript` `Vite` `Tailwind CSS`
 
-## 📊 Estadísticas
-
-- **Experiencia:** 5+ meses desarrollo full-stack profesional
-- **Repositorios públicos:** 6 proyectos activos
-- **Lenguajes principales:** TypeScript, JavaScript
-- **Proyectos empresariales:** 1 (TI-Impulso)
-- **Certificaciones:** 3 (Power BI Master, CCNA, Cybersecurity Jr)
+### [DnD App](https://github.com/Joselito-informatico/DnD-app) · [Ver demo](https://dnd-app-player.vercel.app)
+Aplicación para gestionar personajes de Dungeons & Dragons, con inventario y lanzamiento de dados.
+`React` `Vite` `PWA`
 
 ---
 
-## 📞 Conecta conmigo
+## 🛠️ Habilidades
 
-- **Email:** ji.leblanc.aravena@gmail.com
-- **LinkedIn:** [j-leblanc-ing](https://www.linkedin.com/in/j-leblanc-ing/)
-- **Teléfono:** +56 9 3873 7240
-- **GitHub:** [Joselito-informatico](https://github.com/Joselito-informatico)
-
----
-
-## 💬 Disponibilidad
-
-**Buscando:** Posición de Desarrollador Full-Stack (Junior/Semi-Senior)  
-**Ubicación:** Santiago, Chile | Arica, Chile (disponible híbrido/remoto)  
-**Disponibilidad:** Inmediata
+| Área | Conocimientos |
+|---|---|
+| **Análisis funcional** | Levantamiento de requerimientos, análisis de procesos, documentación técnica, manuales de usuario, capacitación y soporte a usuarios |
+| **Desarrollo** | React, TypeScript, JavaScript, Node.js, Express, API REST, PHP, HTML5, CSS3, Tailwind CSS |
+| **Datos** | Power BI (modelado, DAX, RLS), Excel, MySQL, MongoDB, análisis exploratorio de datos |
+| **Herramientas** | Git, GitHub, Linux, Microsoft 365 |
+| **Redes y seguridad** | Fundamentos de redes, análisis de ciberseguridad (nivel junior) |
 
 ---
 
-## 📄 Licencia
+## 🎓 Formación y certificaciones
 
-Todos mis proyectos están bajo licencia MIT - úsalos libremente.
-
----
-
-**Última actualización:** Marzo 2026  
-**Visitantes:** [![Profile views](https://komarev.com/ghpvc/?username=Joselito-informatico&color=brightgreen)](https://github.com/Joselito-informatico)
+- **Ingeniería Civil en Computación e Informática** – Universidad de Tarapacá, titulado en 2025
+- **Power BI Master** – Platzi, 12/2025
+- **Excel Intermedio** – Platzi, 12/2025
+- **CCNA: Introduction to Networks** – Cisco Networking Academy, 2024
+- **Junior Cybersecurity Analyst** – Cisco Networking Academy, 2024
