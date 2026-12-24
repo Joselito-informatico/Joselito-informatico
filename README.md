@@ -1,73 +1,39 @@
-# Hola 👋 Soy José Ignacio Le Blanc
+# José Ignacio Le Blanc
 
-**Ingeniero Civil en Computación e Informática | Análisis funcional y desarrollo de software**
+Soy Ingeniero Civil en Computación e Informática, de Arica. Levanto requerimientos con las personas que van a usar un sistema, analizo cómo trabajan y después lo desarrollo.
 
-📍 Arica, Chile · Disponible para trabajo 100% remoto o traslado inmediato
+Ahora trabajo en [KunDev](https://kundev.cl), una empresa de software que formé con tres socios, y hago clases en la Universidad de Tarapacá. Estoy disponible para trabajar en remoto o trasladarme de inmediato.
 
-[Portafolio](https://jleblanc.vercel.app) · [LinkedIn](https://www.linkedin.com/in/j-leblanc-ing/) · [ji.leblanc.aravena@gmail.com](mailto:ji.leblanc.aravena@gmail.com) · +56 9 3873 7240
+[Portafolio](https://jleblanc.vercel.app) | [LinkedIn](https://www.linkedin.com/in/j-leblanc-ing/) | [ji.leblanc.aravena@gmail.com](mailto:ji.leblanc.aravena@gmail.com) | +56 9 3873 7240
 
----
+## Proyectos
 
-## 🎯 Sobre mí
+### [Sistema de Tickets](https://github.com/Joselito-informatico/SistemaTickets)
 
-Tengo más de un año de experiencia levantando requerimientos con usuarios y clientes, analizando procesos operativos y convirtiéndolos en soluciones de software. También elaboro documentación técnica y manuales de usuario, analizo datos con Power BI y hago clases en la universidad.
+[![Ticket en proceso, con la conversación entre una usuaria y la funcionaria que la atiende](img/sistema-de-tickets.webp)](https://sistickets.vercel.app)
 
-🏆 **Tercer lugar, categoría Impacto Social** – Rally Latinoamericano de Innovación 2025
+Plataforma para gestionar incidencias técnicas que desarrollé en mi práctica en TI-Impulso. El usuario crea el ticket, el administrador lo asigna y el funcionario lo responde. También tiene paneles de métricas y un chatbot con respuestas predefinidas.
 
----
+**[Prueba la demo](https://sistickets.vercel.app)** con cualquiera de los tres roles, sin crear una cuenta. Está hecho con React, Node.js, Express y MongoDB.
 
-## 💼 Experiencia
+### [ResumAI Studio](https://github.com/Joselito-informatico/resumai-studio)
 
-**Cofundador | KunDev** · 09/2026 – Actualidad
-- Levanto necesidades con dueños de pymes de Arica y analizo sus procesos operativos.
-- Diseño y desarrollo soluciones a medida, como sistemas de agendamiento y plataformas de gestión interna.
+Editor de currículums con vista previa, exportación a PDF y un modo simple para los filtros de selección (ATS). Todavía lo estoy desarrollando, con React y TypeScript. [Abrir el editor](https://resumai-studio.vercel.app)
 
-**Profesor universitario | Universidad de Tarapacá** · 06/2026 – Actualidad
-- Docente de Introducción al Cálculo, Álgebra I y Bioestadística.
+## Experiencia
 
-**Ingeniero de Software (independiente) | Universidad de Tarapacá** · 03/2025 – 09/2025
-- Desarrollé un sistema para gestionar los informes científicos del Centro Ético Científico, desde el levantamiento de requerimientos.
+- **KunDev**, cofundador, desde septiembre de 2026.
+- **Universidad de Tarapacá**, profesor de Introducción al Cálculo, Álgebra I y Bioestadística, desde junio de 2026.
+- **Universidad de Tarapacá**, ingeniero de software, de marzo a septiembre de 2025. Desarrollé un sistema para gestionar los informes científicos del Centro Ético Científico.
+- **TI-Impulso**, práctica profesional, de febrero a abril de 2025.
+- **Freelance**, septiembre y octubre de 2024. Hice un Help Desk a medida en PHP y MySQL, con su documentación y manuales de usuario.
 
-**Desarrollador de Sistema de Tickets (práctica profesional) | TI-Impulso** · 02/2025 – 04/2025
-- Desarrollé una plataforma MERN de gestión de incidencias con chatbot y panel de métricas.
+En 2025 saqué el tercer lugar en Impacto Social del Rally Latinoamericano de Innovación.
 
-**Desarrollador Full-Stack | Freelance** · 09/2024 – 10/2024
-- Desarrollé un sistema Help Desk a medida con PHP y MySQL, con documentación técnica y manuales de usuario.
+## Con qué trabajo
 
----
+- **Desarrollo:** React, TypeScript, JavaScript, Node.js, Express, PHP y Python.
+- **Datos:** MySQL, MongoDB, Excel y Power BI.
+- **Análisis:** levantamiento de requerimientos, análisis de procesos, documentación técnica y manuales de usuario.
 
-## 🚀 Proyectos destacados
-
-### [SistemaTickets](https://github.com/Joselito-informatico/SistemaTickets)
-Plataforma de gestión de incidencias con tres roles, panel de métricas y un chatbot que sugiere soluciones predefinidas según la categoría del ticket.
-`React` `Node.js` `Express` `MongoDB`
-
-### [ResumAI Studio](https://github.com/Joselito-informatico/resumai-studio) · [Ver demo](https://resumai-studio.vercel.app)
-Plataforma web para crear currículums optimizados para sistemas ATS, con editor en tiempo real basado en esquemas JSON.
-`React` `TypeScript` `Vite` `Tailwind CSS`
-
-### [DnD App](https://github.com/Joselito-informatico/DnD-app) · [Ver demo](https://dnd-app-player.vercel.app)
-Aplicación para gestionar personajes de Dungeons & Dragons, con inventario y lanzamiento de dados.
-`React` `Vite` `PWA`
-
----
-
-## 🛠️ Habilidades
-
-| Área | Conocimientos |
-|---|---|
-| **Análisis funcional** | Levantamiento de requerimientos, análisis de procesos, documentación técnica, manuales de usuario, capacitación y soporte a usuarios |
-| **Desarrollo** | React, TypeScript, JavaScript, Node.js, Express, API REST, PHP, Python, C, C++, C# (nivel básico), HTML5, CSS3, Tailwind CSS |
-| **Datos** | Power BI (modelado, DAX, RLS), Excel, MySQL, MongoDB, análisis exploratorio de datos |
-| **Herramientas** | Git, GitHub, Linux, Microsoft 365 |
-| **Redes y seguridad** | Fundamentos de redes, análisis de ciberseguridad (nivel junior) |
-
----
-
-## 🎓 Formación y certificaciones
-
-- **Ingeniería Civil en Computación e Informática** – Universidad de Tarapacá, titulado en 2025
-- **Power BI Master** – Platzi, 12/2025
-- **Excel Intermedio** – Platzi, 12/2025
-- **CCNA: Introduction to Networks** – Cisco Networking Academy, 2024
-- **Junior Cybersecurity Analyst** – Cisco Networking Academy, 2024
+El detalle de mis estudios y certificaciones está en el [portafolio](https://jleblanc.vercel.app/#sobre-mi).
