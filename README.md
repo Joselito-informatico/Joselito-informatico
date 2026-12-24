@@ -1,6 +1,6 @@
-# José Ignacio Le Blanc
+<h1><img src="img/encabezado.svg" alt="José Ignacio Le Blanc, Ingeniero Civil en Computación e Informática" width="100%"></h1>
 
-Soy Ingeniero Civil en Computación e Informática, de Arica. Levanto requerimientos con las personas que van a usar un sistema, analizo cómo trabajan y después lo desarrollo.
+Soy de Arica. Levanto requerimientos con las personas que van a usar un sistema, analizo cómo trabajan y después lo desarrollo.
 
 Ahora trabajo en [KunDev](https://kundev.cl), una empresa de software que formé con tres socios, y hago clases en la Universidad de Tarapacá. Estoy disponible para trabajar en remoto o trasladarme de inmediato.
 
@@ -10,7 +10,7 @@ Ahora trabajo en [KunDev](https://kundev.cl), una empresa de software que formé
 
 ### [Sistema de Tickets](https://github.com/Joselito-informatico/SistemaTickets)
 
-[![Ticket en proceso, con la conversación entre una usuaria y la funcionaria que la atiende](img/sistema-de-tickets.webp)](https://sistickets.vercel.app)
+[![Recorrido animado: la usuaria crea un ticket, la administradora lo asigna y la funcionaria lo responde](img/recorrido-ticket.gif)](https://sistickets.vercel.app)
 
 Plataforma para gestionar incidencias técnicas que desarrollé en mi práctica en TI-Impulso. El usuario crea el ticket, el administrador lo asigna y el funcionario lo responde. También tiene paneles de métricas y un chatbot con respuestas predefinidas.
 
