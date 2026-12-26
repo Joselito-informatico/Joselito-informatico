@@ -16,9 +16,9 @@ Plataforma para gestionar incidencias técnicas que desarrollé en mi práctica 
 
 **[Prueba la demo](https://sistickets.vercel.app)** con cualquiera de los tres roles, sin crear una cuenta. Está hecho con React, Node.js, Express y MongoDB.
 
-### [ResumAI Studio](https://github.com/Joselito-informatico/resumai-studio)
+### [Una Plana](https://github.com/Joselito-informatico/una-plana)
 
-Editor de currículums con vista previa, exportación a PDF y un modo simple para los filtros de selección (ATS). Todavía lo estoy desarrollando, con React y TypeScript. [Abrir el editor](https://resumai-studio.vercel.app)
+Creador de currículums para personas que no saben de diseño ni de programación. Hace una pregunta a la vez y al final descargas la hoja en PDF. Lo hice con React y TypeScript. [Hacer un currículum](https://una-plana.vercel.app)
 
 ## Experiencia
 
